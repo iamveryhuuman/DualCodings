@@ -19,6 +19,12 @@
 - [ ] Add `ctx status` check to the AI boot process.
 - [ ] Refine context schemas based on test results.
 
+## Milestone 4: Deployment & Verification
+- [ ] SSH into Linux server and clone repository.
+- [ ] Run `setup.sh` and verify container status.
+- [ ] Confirm read-only mounts for /media and /server-config.
+- [ ] Perform first `ctx status` check on the server.
+
 ## Milestone 4: Long-term Maintenance
 - [ ] Add auto-archiving for old context.
 - [ ] Implement search/indexing for `MEMORIES.md`.
