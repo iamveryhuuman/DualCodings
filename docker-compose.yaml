@@ -1,0 +1,21 @@
+services:
+  dev-env:
+    image: mcr.microsoft.com/devcontainers/base:ubuntu
+    container_name: project-brain
+    volumes:
+      # The actual code you are working on (Read/Write)
+      - ./projects:/home/vscode/projects
+      
+      # The Context/Memory files (Read/Write)
+      - ./.context:/home/vscode/context
+      
+      # Example: Media Server access (Read-Only)
+      # Replace these paths with your actual server paths
+      - ${MEDIA_PATH:-/mnt/media}:/media:ro
+      - ${CONFIG_PATH:-/etc/opt}:/server-config:ro
+
+    environment:
+      - GIT_EDITOR=vim
+    user: vscode
+    working_dir: /home/vscode/projects
+    command: sleep infinity
